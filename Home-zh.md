@@ -1,6 +1,6 @@
 # PAL Bend Player Tools 中文文档（Wiki）
 
-[English](Home) · [项目仓库](https://github.com/kltyton/Pal-bend-player-tools) · [AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)
+[English](Home) · [项目仓库](https://github.com/kltyton/Pal-bend-player-tools) · [AnimCue Studio](https://github.com/kltyton/AnimCue-Studio) · [ParticleCue Studio](https://github.com/kltyton/ParticleCue-Studio)
 
 欢迎查阅 **PAL Bend Player Tools** 使用文档。本插件与配套命令行脚本专为 [PlayerAnimationLib (PAL)](https://github.com/ZigytheBird/PlayerAnimationLib) 打造，支持在 Blockbench 中一站式制作、导入、导出 **PAL 原版弯曲**、**MoreRotation 三轴弯曲**、**Emotecraft**、**龙核玩家模型版** 以及 **KosmX Blender 5.2+** 玩家动画。
 

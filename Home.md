@@ -1,6 +1,6 @@
 # PAL Bend Player Tools Wiki
 
-[简体中文](Home-zh) · [Repository](https://github.com/kltyton/Pal-bend-player-tools) · [AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)
+[简体中文](Home-zh) · [Repository](https://github.com/kltyton/Pal-bend-player-tools) · [AnimCue Studio](https://github.com/kltyton/AnimCue-Studio) · [ParticleCue Studio](https://github.com/kltyton/ParticleCue-Studio)
 
 Welcome to the **PAL Bend Player Tools** documentation. This Blockbench plugin and companion CLI toolset let you create, pose, import, and export bendable Minecraft player animations for [PlayerAnimationLib (PAL)](https://github.com/ZigytheBird/PlayerAnimationLib), **MoreRotation**, **Emotecraft**, **DragonCore**, and **KosmX Blender 5.2+**.
 
